@@ -7,7 +7,7 @@ A comprehensive Deep Learning repository featuring practical implementations of 
 An AI-powered car valuation system that combines vehicle
 specifications and image analysis using deep learning.
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://pavankoli10-deep-n-autoworthai-githubautoworth-dashboard-0wiwdr.streamlit.app/)
+(https://pavankoli10-deep-n-autoworthai-githubautoworth-dashboard-0wiwdr.streamlit.app/)
 
 ### Key Features
 - DNN-based tabular price prediction
